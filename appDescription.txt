@@ -1,0 +1,8 @@
+app kya hoga -> app me hum users post likh paege
+
+1. app me hume user create karne hai 
+2. login and register add karna hai 
+3. logout bhii add karege 
+4. post creation bhii karege
+5. post like bhii karaege 
+6. post delete ka option bhii dege par usko dikhega jo shirf owner ho sbko nhii dikhega
